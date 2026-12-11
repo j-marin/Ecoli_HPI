@@ -6,19 +6,19 @@ library(adephylo)
 library(treeio)
 library(dplyr)
 
-# rate equation parameters to get
-mu <- 1.778415e-05 # alpha
-lambda <- 5.209e-03 # beta
+# rate equation parameters (inferred from step 1 - parametrization.R)
+mu <- 1.778415e-05 # coefficient alpha
+lambda <- 5.209e-03 # coefficient beta
 k <- 1.821709e-09
 
 # lower CI
-mu <- 1.463065e-05 # alpha
-lambda <- 6.784954e-03 # beta
+mu <- 1.463065e-05 # coefficient alpha
+lambda <- 6.784954e-03 # coefficient beta
 k <- 1.821709e-09
 
 # upper CI
-mu <- 2.093766e-05 # alpha
-lambda <- 3.633907e-03 # beta
+mu <- 2.093766e-05 # coefficient alpha
+lambda <- 3.633907e-03 # coefficient beta
 k <- 1.821709e-09
 
 ## open date file and trees
